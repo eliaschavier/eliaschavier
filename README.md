@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/elias-inacio0)
 [![CodePen](https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black)](https://codepen.io/eliasinacio)
 
-Sou Desenvolvedor Full Stack com 5+ anos de experiência desenvolvendo soluções e integrações para Oracle Commerce Cloud. Tenho trabalhado principalmente com React e Node.js, além de um pouco de TypeScript e Python.
+Sou Desenvolvedor Full Stack com 5+ anos de experiência desenvolvendo soluções e integrações para Oracle Commerce Cloud. Tenho trabalhado principalmente com React e Node.js, além de TypeScript e Python.
 
 Prezo sempre por escrever código simples, limpo e performático e, atualmente, também estou explorando o uso de AI Agents no desenvolvimento.
 
