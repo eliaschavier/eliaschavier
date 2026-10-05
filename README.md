@@ -3,13 +3,9 @@
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eliaschavier/)
 [![CodePen](https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black)](https://codepen.io/eliasinacio)
 
-Sou Desenvolvedor Full Stack com 5+ anos de experiência desenvolvendo soluções e integrações para Oracle Commerce Cloud. Tenho trabalhado principalmente com React e Node.js, além de TypeScript e Python.
+Sou Desenvolvedor Full Stack com 5+ anos de experiência desenvolvendo soluções e integrações para Oracle Commerce Cloud.
 
-Prezo sempre por escrever código simples, limpo e performático e, atualmente, também estou explorando o uso de AI Agents no desenvolvimento.
-
-Sou graduado em Análise e Desenvolvimento de Sistemas pela Uninter.
-
-Algumas das tecnologias com as quais tenho experiência:
+Graduado em Análise e Desenvolvimento de Sistemas pela Uninter, tenho trabalhado principalmente com React e Node.js, além de conhecer TypeScript e Python. Atualmente, também tenho explorado o uso de AI nas diferentes fases do desenvolvimento.
 
 ![Javascript Icon](https://img.icons8.com/color/36/000000/javascript.png "Javascript")
 ![Typescript Icon](https://img.icons8.com/color/36/000000/typescript.png "Typescript")
@@ -17,8 +13,6 @@ Algumas das tecnologias com as quais tenho experiência:
 ![React Icon](https://img.icons8.com/officel/36/000000/react.png "ReactJS")
 ![Python Icon](https://img.icons8.com/color/36/000000/python.png "Python")
 
-Além de código, amo fotografar, jogar xadrez, andar de skate, criar pixel arts e ouvir música (principalmente lo-fi).
-
-De vez em quando crio algumas pixel arts [aqui :)](https://www.pixilart.com/oeliasdev)
+Além de código, gosto de fotografar, jogar xadrez, andar de skate, ouvir música (principalmente lo-fi) e criar pixel arts [aqui :)](https://www.pixilart.com/eliasin).
 
 > *Faça pouco ou faça muito, mas faça algo todos os dias.*
