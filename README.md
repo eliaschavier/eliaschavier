@@ -1,23 +1,34 @@
-# Oi, eu sou o Elias :v:
+# `elias chavier`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eliaschavier/eliaschavier/gitascii/profiles/default/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eliaschavier/eliaschavier/gitascii/profiles/default/light.svg">
-  <img alt="GitAscii Profile" src="https://raw.githubusercontent.com/eliaschavier/eliaschavier/gitascii/profiles/default/dark.svg" width="100%">
-</picture>
+## `about me`
+
+I'm a Full Stack Developer with 5+ years of experience building and maintaining web applications, e-commerce platforms and software integrations.
+
+My professional background includes working with Oracle Commerce Cloud, developing frontend features and backend integrations for production e-commerce environments.
+
+    🎓 Degree in Systems Analysis and Development — Uninter.
+
+    💻 Professional experience with JavaScript, React and Node.js.
+
+    🌱 Currently deepening my knowledge of TypeScript and software architecture.
+
+    🤖 Exploring AI-assisted development and its applications across the software development lifecycle.
+    
+## `you can find me here`
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eliaschavier/)
 [![CodePen](https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black)](https://codepen.io/eliasinacio)
+[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/oeliaaas/)
 
-Sou Desenvolvedor Full Stack com 5+ anos de experiência desenvolvendo soluções e integrações para Oracle Commerce Cloud.
+## `my skills`
 
-Graduado em Análise e Desenvolvimento de Sistemas pela Uninter, tenho trabalhado principalmente com React e Node.js, além de conhecer TypeScript e Python. Atualmente, também tenho explorado o uso de AI nas diferentes fases do desenvolvimento.
+[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,react,python,docker)](https://skillicons.dev)
 
-![Javascript Icon](https://img.icons8.com/color/36/000000/javascript.png "Javascript")
-![Typescript Icon](https://img.icons8.com/color/36/000000/typescript.png "Typescript")
-![NodeJs Icon](https://img.icons8.com/fluency/36/node-js.png "NodeJS")
-![React Icon](https://img.icons8.com/officel/36/000000/react.png "ReactJS")
-![Python Icon](https://img.icons8.com/color/36/000000/python.png "Python")
+## `my stats`
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=eliaschavier&theme=github-dark-blue&hide_border=true&border_radius=10)](https://git.io/streak-stats)
+[![Most used languages](https://gitcard-studio.creativecode.com.co/api/languages?username=eliaschavier&theme=dark&locale=en&preview=true&border=true)](https://gitcard-studio.creativecode.com.co/?user=eliaschavier&theme=dark&border=true)
+
 
 Além de código, gosto de fotografar, jogar xadrez, andar de skate, ouvir música (principalmente lo-fi) e criar pixel arts [aqui :)](https://www.pixilart.com/eliasin).
 
