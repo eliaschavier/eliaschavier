@@ -27,6 +27,7 @@ My professional background includes working with Oracle Commerce Cloud, developi
 ### `Tools & Environment`
 
 [![Linux, Git, Docker, MySQL, PostgreSQL](https://skillicons.dev/icons?i=linux,git,docker,mysql,postgres)](https://skillicons.dev)
+<img height="48px" src="https://blog.avenuecode.com/hubfs/oracle-commerce-cloud.png" />
 
 ## `Beyond Code`
 
