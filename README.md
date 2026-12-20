@@ -28,17 +28,6 @@ My professional background includes working with Oracle Commerce Cloud, developi
 
 [![Linux, Git, Docker, MySQL, PostgreSQL](https://skillicons.dev/icons?i=linux,git,docker,mysql,postgres)](https://skillicons.dev)
 
-## `GitHub Stats`
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=eliaschavier&show_icons=true&hide_border=true&bg_color=0B1220&title_color=94A3B8&text_color=CBD5E1&icon_color=64748B&include_all_commits=true" />
-  <img height="165" src="https://gitcard-studio.creativecode.com.co/api/languages?username=eliaschavier&theme=dark&locale=en&preview=true&border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=eliaschavier&theme=nord&hide_border=true&background=0B1220&ring=94A3B8&fire=64748C&currStreakLabel=94A3B8" />
-</p>
-
 ## `Beyond Code`
 
 When I'm not coding, you'll probably find me:
